@@ -1,2 +1,3 @@
 # PScan
-Multithreaded TCP/UDP port scanner and recon tool in Python. Three-state UDP detection via ICMP, host validation, menu-driven TUI.
+
+***PScan is a learning-focused multithreaded TCP/UDP port scanner and recon toolkit in Python. Every feature exists to understand a protocol or technique by building it by hand. It is not meant to replace nmap.***
