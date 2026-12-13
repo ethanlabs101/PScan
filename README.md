@@ -1,6 +1,6 @@
 # PScan
 
-• [Current Release](https://github.com/ethanlabs101/PScan/releases/tag/v3.0.0) • [Technical Details](https://github.com/ethanlabs101/PScan/blob/main/DOCS.md)
+★ [Current Release](https://github.com/ethanlabs101/PScan/releases/tag/v3.0.0) • [Technical Details](https://github.com/ethanlabs101/PScan/blob/main/DOCS.md) ★
 
 ![PScan PNG](https://github.com/ethanlabs101/PScan/blob/main/PScan.png)
 
