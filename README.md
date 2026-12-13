@@ -1,13 +1,14 @@
 # PScan
 
-★ [Current Release](https://github.com/ethanlabs101/PScan/releases/tag/v3.0.0) ★ [Technical Details](https://github.com/ethanlabs101/PScan/blob/main/DOCS.md) ★
+- [Current Release](https://github.com/ethanlabs101/PScan/releases/tag/v3.0.0)
+- [Technical Details](https://github.com/ethanlabs101/PScan/blob/main/DOCS.md)
 
 <details>
 <summary><b><code>Preview</code></b></summary>
   
 |PScan.png|
 |--|
-|![img](https://github.com/ethanlabs101/PScan/PScan.png)|
+|![pscan-png](https://github.com/ethanlabs101/PScan/blob/main/PScan.png)|
 
 > GIF will be included once scanme.nmap.org is back online to scan
 </details>
