@@ -1,5 +1,5 @@
 # PScan
 
-• [Current Release](https://github.com/ethanlabs101/PScan/releases/tag/v3.0.0) • [Technical Details]()
+• [Current Release](https://github.com/ethanlabs101/PScan/releases/tag/v3.0.0) • [Technical Details](https://github.com/ethanlabs101/PScan/blob/main/DOCS.md)
 
 ***PScan is a learning-focused multithreaded TCP/UDP port scanner and recon toolkit in Python. Every feature exists to understand a protocol or technique by building it by hand. It is not meant to replace nmap.***
